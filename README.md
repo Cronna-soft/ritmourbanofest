@@ -55,6 +55,7 @@ Este proyecto ha sido diseñado y desarrollado exclusivamente por **Daniel Audor
 Este proyecto está en evolución y puede expandirse con mejoras adicionales, como:
 
 ✅ Detalles de la disponibilidad de las entradas
+
 ✅ Implementación de animaciones avanzadas en CSS  
 ✅ Expansión de la interactividad con JavaScript  
 ✅ Optimización de rendimiento y accesibilidad
