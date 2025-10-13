@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- META SEO -->
+	<meta name="description" content="Ritmo Urbano Fest 2025 - El festival más vibrante de música urbana en Bogotá. Disfruta de reguetón, trap y rap en vivo junto a los mejores artistas del género.">
+	<meta name="keywords" content="ritmo urbano fest, musica, regueton, trap, rap, bogota, eventos musicales, conciertos en Colombia">
+	<meta name="author" content="Cronna Soft">
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#8B00FF">
+
+	<!-- OPEN GRAPH / REDES SOCIALES -->
+	<meta property="og:title" content="Ritmo Urbano Fest 2025">
+	<meta property="og:description" content="El festival de música urbana más esperado del año llega a Bogotá. ¡No te quedes sin tu entrada!">
+	<meta property="og:image" content="./assets/image/logo_evento.webp">
+	<meta property="og:url" content="https://proyecto-ritmourbanofest.netlify.app/">
+	<meta property="og:type" content="website">
+
+	<!-- TWITTER CARD -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Ritmo Urbano Fest 2025">
+	<meta name="twitter:description" content="El festival de música urbana más vibrante en Bogotá. ¡Compra tus boletos ahora!">
+	<meta name="twitter:image" content="./assets/image/logo_evento.webp">
+
+	<!-- BOOTSTRAP -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+	
+	<!-- HOJA DE ESTILOS -->
+	<link rel="stylesheet" href="./css/style.css">
+	
+	<!-- FUENTES GOOGLE -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+	
+	<title>Ritmo Urbano Fest 2025</title>
+</head>
+<body>
+	
+	<header>
+		<nav class="navbar navbar-expand-lg">
+			<div class="container">
+				<a class="navbar-brand" href="#">
+					<img src="./assets/image/logo_evento.webp" alt="Imagen Logotipo Evento" class="image-navbar d-lg-none">
+				</a>
+
+				<button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+
+				<div class="navbar-collapse offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
+					<div style="margin-top: 15px;">
+						<div class="offcanvas-header">
+						    <button type="button" class="btn-close" style=";" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+						</div>
+
+						<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+							<li class="nav-item">
+							  <a class="nav-link active d-lg-none" aria-current="page" href="#">Inicio</a>
+							</li>
+							<li class="nav-item">
+							  <a class="nav-link" href="#about">Sobre</a>
+							</li>
+							<li class="nav-item">
+							  <a class="nav-link" href="#artistas">Artistas</a>
+							</li>
+							<li class="nav-item">
+							  <a class="nav-link" href="#horarios">Horarios</a>
+							</li>
+							<li class="nav-item d-none d-lg-block">
+								<a class="navbar-brand nav-link" href="#">
+									<img src="./assets/image/logo_evento.webp" alt="Imagen Logotipo Evento" class="image-navbar">
+								</a>
+							</li>
+							<li class="nav-item">
+							  <a class="nav-link" href="#entradas">Entradas</a>
+							</li>
+							<li class="nav-item">
+							  <a class="nav-link" href="#ubicacion">Ubicación</a>
+							</li>
+							<li class="nav-item">
+							  <a class="nav-link" href="#sponsor">Sponsors</a>
+							</li>
+						</ul>
+					</div>
+					
+					<div class="d-flex flex-column align-items-center d-lg-none" style="margin-bottom: 10px;">
+						<img src="./assets/image/logo_evento.webp" alt="Logo Festival" class="image-offcanvas">
+
+						<h6 class="title-offcanvas">&copy; Ritmo Urbano Fest 2025</h6>
+					</div>
+				</div>
+			</div>
+		</nav>
+	</header>
+
+	<main>
+		<!-- HERO -->
+		<section class="seccion hero">
+			<div class="hero-section">
+				<div class="container-fluid d-flex flex-column justify-content-center align-items-center gap-4 gap-lg-5">
+					<div class="hero-item">
+						<h1 class="titulo titulo-hero">Ritmo Urbano Fest 2025</h1>
+					</div>
+					<div class="hero-item">
+						<h4 class="subtitulo-hero">Bógota, Colombia</h4>
+						<h4 class="subtitulo-hero">12 de Diciembre de 2025</h4>
+					</div>
+					<div class="hero-item">
+						<div class="timer d-flex justify-content-between">
+							<div class="d-flex flex-column align-items-center justify-content-center">
+								<span id="days" class="time-item"></span>
+								<span class="time-detail">Días</span>
+							</div>
+							<div class="d-flex flex-column align-items-center justify-content-center">
+								<span id="hours" class="time-item"></span>
+								<span class="time-detail">Horas</span>
+							</div>
+							<div class="d-flex flex-column align-items-center justify-content-center">
+								<span id="minutes" class="time-item"></span>
+								<span class="time-detail">Minutos</span>
+							</div>
+							<div class="d-flex flex-column align-items-center justify-content-center">
+								<span id="seconds" class="time-item"></span>
+								<span class="time-detail">Segundos</span>
+							</div>
+						</div>
+					</div>
+					<div class="hero-item">
+						<a href="#entradas" >
+							<button type="button" class="boton boton-primario">Comprar boletos</button>
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ABOUT -->
+		<section id="about" class="seccion about">
+			<div class="container d-flex align-items-center h-100">
+				<div class="about-section">
+					<div class="about-item about-data">
+						<h3 class="titulo titulo-about">Sobre el evento</h3>
+
+						<p class="texto-about">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt facilis deserunt, exercitationem aperiam fugit sit dolore tempore molestias reprehenderit, quia incidunt? Mollitia quis eveniet repellat placeat id praesentium facere impedit.</p>
+					</div>
+
+					<!-- Button trigger modal -->
+						<div class="about-item">
+							<button type="button" class="button-modal" data-bs-toggle="modal" data-bs-target="#exampleModal">
+								<!-- <img src="" alt="" class="video-button-modal"> -->
+								<div class="video-button-modal"></div>
+							</button>
+						</div>
+
+					<!-- Modal -->
+					<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+					  <div class="modal-dialog modal-dialog-centered">
+					  	<div class="modal-content">
+							<video class="video-about" autoplay controls muted loop>
+								<source src="./assets/video_evento.mp4" type="video/mp4"/>
+							</video> <!-- Usar video promocional -->
+					  	</div>
+					  </div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ARTISTAS -->
+		<section id="artistas" class="seccion artistas">
+			<div class="artistas-section">
+				<div class="container">
+					<div class="artistas-item">
+						<h3 class="titulo titulo-artistas">Artistas confirmados</h3>
+					</div>
+
+					<div class="artistas-item">
+						<div id="artistasContent" class="artistas-content artistas-scroll">
+							<!-- ... Contenido en la carpeta "js/modules", archivo Artistas.js -->
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		<div class="secciones-doble">
+			<!-- HORARIOS -->
+			<section id="horarios" class="seccion horarios">
+				<div class="container">
+					<div class="horario-item">
+						<h3 class="titulo titulo-horario">Line up y horarios</h3>
+					</div>
+
+					<div class="horario-item">
+						<table class="tabla-horario">
+							<thead>
+								<tr>
+									<th>Escenario</th>
+									<th>Horario</th>
+								</tr>
+							</thead>
+							<tbody id="horarioData">
+								<!--  -->
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</section>
+				
+			<!-- ENTRADAS -->
+			<section id="entradas" class="seccion entradas">
+				<div class="container">
+					<div class="entrada-item">
+						<h3 class="titulo titulo-entrada">Entradas</h3>
+					</div>
+
+					<div id="entradasData" class="entrada-item">
+						<!--  -->
+					</div>
+				</div>
+			</section>
+		</div>
+		
+		<div class="secciones-doble">
+			<!-- UBICACION -->
+			<section id="ubicacion" class="seccion ubicacion">
+				<div class="container">
+					<div class="ubicacion-item">
+						<h3 class="titulo titulo-ubicacion">Ubicación</h3>
+					</div>
+
+					<div class="ubicacion-item d-flex flex-column align-items-center justify-content-center">
+						<!-- Mapa -->
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.689974134349!2d-74.07975645113959!3d4.649275035632835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9b4abdd8d3f3%3A0xd90a6f9db0df8c1e!2sMovistar%20Arena!5e0!3m2!1ses!2sco!4v1757973929889!5m2!1ses!2sco" class="mapa-ubicacion" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+						<!-- texto de bienvenida -->
+						<p class="texto-ubicacion">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vero, unde repellat odio.</p>
+					</div>
+				</div>
+			</section>
+			
+			<!-- SPONSORS -->
+			<section id="sponsor" class="seccion sponsor">
+				<div class="container">
+					<div class="sponsor-item">
+						<h3 class="titulo titulo-sponsor">Sponsors</h3>
+					</div>
+
+					<div class="sponsor-item">
+						<div id="sponItem" class="content-sponsor">
+							<!--  -->
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>
+		<!-- ... -->
+	</main>
+
+	<footer class="footer">
+		<div class="footer-site d-flex flex-column align-items-center">
+			<img src="./assets/image/logo_evento.webp" alt="Logo Festival" class="image-footer">
+
+			<h6 class="titulo titulo-footer">Ritmo Urbano Fest 2025</h6>
+		</div>
+
+		<div class="copyright">
+			<h6 class="subtitulo-copyright"><span id="year"></span> &copy; Proyecto: Ritmo Urbano Fest</h6>
+
+			<div class="d-flex flex-column flex-lg-row gap-3 justify-content-center align-items-center">
+				<ul class="redes-dev">
+					<li><a href="https://github.com/Cronna-soft" class="redes-dev-link" rel="noopener noreferrer"><i class="bi bi-github"></i></a></li>
+					<li><a href="https://www.instagram.com/" class="redes-dev-link" rel="noopener noreferrer"><i class="bi bi-instagram"></i></a></li>
+					<li><a href="https://www.linkedin.com/in/dannnor/" class="redes-dev-link" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a></li>
+					<li><a href="https://api.whatsapp.com/send?phone=573175403782" class="redes-dev-link" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a></li>
+				</ul>
+				<h6 class="subtitulo-dev">Desarrollado por Cronna Soft</h6>
+			</div>
+		</div>
+	</footer>
+
+	<script type="module" src="./js/main.js"></script>
+	<!-- BOOTSTRAP JS -->
+	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>	
+
+</body>
+</html>
