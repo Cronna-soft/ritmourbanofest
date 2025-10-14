@@ -526,7 +526,7 @@ button.boton-primario {
 		flex-direction: column;
 		justify-content: space-between;
 		margin-top: 20px;
-		height: 50vh;
+		min-height: 50vh; height: auto;
 		background: linear-gradient(to top, #7E06E050, transparent);
 	}
 
